@@ -1,6 +1,6 @@
 {
   "name": "@gooddollar/kms-ethereum-signing",
-  "version": "1.0.4",
+  "version": "1.1.0",
   "description": "Native Ethereum transaction signing using AWS KMS with secp256k1 support",
   "packageManager": "pnpm@12.18.0",
   "main": "dist/index.js",
